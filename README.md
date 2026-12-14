@@ -73,6 +73,4 @@ This is a collaborative Group 175 project. Team members' roles and contributions
 Acknowledgement
 Thank you for visiting Group 175's Climate Risk and Health Predictions project.
 Group 175 — We Learn, Build, and Grow Together.
-Step 2: Save your README
-After pasting the content:
-Scroll to the top or bottom as necessary.
+
